@@ -1,0 +1,65 @@
+/* ==============================
+   סרגל כלים – TextEditor
+   ============================== */
+.keyboard-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  background-color: #3b3b3b;
+  border-bottom: 1px solid #555;
+  border-radius: 8px;
+  color: #fff;
+  justify-content: space-between;
+}
+
+/* אגפים (לפי הקוד הנוכחי ניתן להוסיף divים אם רוצים צבעים שונים) */
+.toolbar-left,
+.toolbar-center,
+.toolbar-right {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* צבעים שונים לכל אגף */
+.toolbar-left button {
+  background-color: #ffadad;
+  color: #2b2b2b;
+}
+
+.toolbar-center button {
+  background-color: #ffd6a5;
+  color: #2b2b2b;
+}
+
+.toolbar-right button {
+  background-color: #caffbf;
+  color: #2b2b2b;
+}
+
+.toolbar-left button:hover,
+.toolbar-center button:hover,
+.toolbar-right button:hover {
+  filter: brightness(1.2);
+}
+
+/* inputs – צבע, גודל, גופן */
+.keyboard-toolbar input[type="range"],
+.keyboard-toolbar input[type="color"],
+.keyboard-toolbar select,
+.keyboard-toolbar input[type="text"] {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+  cursor: pointer;
+}
+
+/* כפתורי מחיקה/שמור/Undo */
+.delete-text {
+  display: flex;
+  gap: 8px;
+  margin-top: 5px;
+}
+
+
